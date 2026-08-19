@@ -1,0 +1,24 @@
+services:
+  hotel-app:
+    build: .
+    container_name: hotel-app
+    restart: unless-stopped
+    ports:
+      - "8051:8051"
+    environment:
+      - PORT=8051
+      - HOST=0.0.0.0
+      - DEBUG=False
+      - SECRET_KEY=hotel-app-production-secret-key
+      - HOTEL_SECRET_SALT=hotel_mada_2024_secure_salt_v2
+      - HOTEL_ADMIN_PASSWORD=admin
+      - HOTEL_GUEST_PASSWORD=guest
+    volumes:
+      - hotel-data:/app/data
+      - hotel-logs:/app/logs
+      - hotel-exports:/app/exports
+
+volumes:
+  hotel-data:
+  hotel-logs:
+  hotel-exports:

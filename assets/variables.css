@@ -1,0 +1,88 @@
+/* ============================================================
+   DESIGN SYSTEM — Hotel App Gestion Hôtelière
+   Centralized CSS custom properties (tokens)
+   ============================================================ */
+
+:root {
+  /* ── Palette principale ── */
+  --color-primary:     #0d6efd;
+  --color-primary-rgb: 13, 110, 253;
+  --color-success:     #198754;
+  --color-success-rgb: 25, 135, 84;
+  --color-warning:     #fd7e14;
+  --color-warning-rgb: 253, 126, 20;
+  --color-danger:      #dc3545;
+  --color-danger-rgb:  220, 53, 69;
+  --color-info:        #0dcaf0;
+  --color-info-rgb:    13, 202, 240;
+  --color-muted:       #6c757d;
+  --color-muted-rgb:   108, 117, 125;
+  --color-sidebar:     #1a2332;
+  --color-sidebar-rgb: 26, 35, 50;
+  --color-bg:          #f8f9fa;
+  --color-card:        #ffffff;
+  --color-text:        #212529;
+  --color-text-secondary: #6c757d;
+  --color-border:      #dee2e6;
+
+  /* ── États chambres ── */
+  --color-room-libre:       #198754;
+  --color-room-occupee:     #dc3545;
+  --color-room-reservee:    #fd7e14;
+  --color-room-maintenance: #6c757d;
+  --color-room-nettoyage:   #0dcaf0;
+
+  /* ── Typographie ── */
+  --font-main: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  /* ── Font sizes ── */
+  --fs-xs:   0.7rem;
+  --fs-sm:   0.8rem;
+  --fs-base: 0.875rem;
+  --fs-md:   1rem;
+  --fs-lg:   1.125rem;
+  --fs-xl:   1.25rem;
+  --fs-2xl:  1.5rem;
+  --fs-3xl:  1.875rem;
+
+  /* ── Spacing ── */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  12px;
+  --space-lg:  16px;
+  --space-xl:  24px;
+  --space-2xl: 32px;
+
+  /* ── Border radius ── */
+  --radius-sm:   6px;
+  --radius-card: 12px;
+  --radius-btn:  8px;
+  --radius-badge: 20px;
+
+  /* ── Shadows ── */
+  --shadow-card:  0 2px 12px rgba(0, 0, 0, 0.07);
+  --shadow-btn:   0 2px 6px rgba(0, 0, 0, 0.12);
+  --shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.12);
+  --shadow-sidebar: 4px 0 20px rgba(0, 0, 0, 0.1);
+
+  /* ── Transitions ── */
+  --transition-fast:   0.15s ease;
+  --transition-base:   0.2s ease;
+  --transition-slow:   0.3s ease;
+
+  /* ── Z-index layers ── */
+  --z-sidebar:   1040;
+  --z-header:    1030;
+  --z-overlay:   1050;
+  --z-modal:     1060;
+  --z-toast:     1080;
+  --z-tooltip:   1090;
+
+  /* ── Sidebar dimensions ── */
+  --sidebar-width: 250px;
+  --header-height: 60px;
+
+  /* ── Input height ── */
+  --input-height: 42px;
+}
